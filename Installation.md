@@ -50,4 +50,4 @@ curl http://localhost:9134/metrics
 
 ## Docker
 
-See [Docker](Docker.md) for container-based deployment.
+See [Docker](Docker) for container-based deployment.

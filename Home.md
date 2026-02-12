@@ -4,8 +4,8 @@ A Prometheus exporter for ZFS pool and dataset metrics. Collects properties from
 
 ## Pages
 
-- [Installation](Installation.md)
-- [Configuration](Configuration.md)
-- [Metrics Reference](Metrics-Reference.md)
-- [Docker](Docker.md)
-- [Prometheus Integration](Prometheus-Integration.md)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Metrics Reference](Metrics-Reference)
+- [Docker](Docker)
+- [Prometheus Integration](Prometheus-Integration)
